@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Validador de Cédula RD</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-content">
+      <div class="logo-section">
+        <div class="logo-jce">JCE</div>
+        <div class="titulo">
+          <h1>Validador de Cédula RD</h1>
+          <p>Validación basada en el algoritmo del Módulo 10 (Luhn)</p>
+        </div>
+      </div>
+      <nav>
+        <ul class="nav-list">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#ejemplos">Ejemplos</a></li>
+          <li><a href="#notas">Notas</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="contenedor">
+      <h2>Verificador de Cédula</h2>
+      <p>Introduce tu número de cédula <strong>(con o sin guiones)</strong> para verificar su validez estructural.</p>
+
+      <input type="text" id="cedulaInput" placeholder="Ej: 00112345678 o 001-1234567-8">
+      <div class="botones">
+        <button id="validateBtn">Validar</button>
+        <button id="clearBtn" class="secundario">Limpiar</button>
+      </div>
+
+      <p id="result"></p>
+    </section>
+
+    <section id="ejemplos" class="info">
+      <h3>Ejemplos / Pruebas</h3>
+      <ul>
+        <li>79927398713 — ejemplo clásico Luhn (válido)</li>
+        <li>001-2345678-2 — formato RD (válido si el dígito verificador coincide)</li>
+      </ul>
+    </section>
+
+    <section id="notas" class="info">
+      <h3>Notas importantes</h3>
+      <ul>
+        <li>Se valida la estructura (11 dígitos) y el dígito verificador con algoritmo Módulo 10 (Luhn).</li>
+        <li>Este validador no consulta la base de datos de la JCE; solo comprueba la regla estructural.</li>
+        <li>La estética se inspira en la paleta institucional (blanco y dorado claro).</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Validador de Cédula Dominicana — Proyecto Académico.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
